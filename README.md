@@ -4,7 +4,7 @@
 
 Code and data for the article
 
-> **N. Masyhur, "Can excitonic-insulator switches beat CMOS? A benchmarked equilibrium bound across the BEC–BCS crossover"** (manuscript in preparation; source in [`paper/`](paper/)).
+> **N. Masyhur, "Screening-limited condensation bounds equilibrium excitonic-insulator switches across the BEC–BCS crossover"** (submitted to Phys. Rev. B; source [`paper/manuscript_prb.tex`](paper/manuscript_prb.tex). The earlier JAP-formatted version is [`paper/manuscript.tex`](paper/manuscript.tex).)
 
 Excitonic insulators and exciton condensates have been proposed as switches that beat the
 60 mV/decade thermionic limit of CMOS. This repository tests that proposal with a chain of
